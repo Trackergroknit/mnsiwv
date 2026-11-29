@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+openai>=2.0
+ccxt>=4.5
+pandas>=2.2
+requests>=2.31
+python-dotenv>=1.0
